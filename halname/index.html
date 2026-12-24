@@ -12,9 +12,9 @@
       gtag('config', 'G-568TEMVNPF');
     </script>
 
-    <title>Halname — mood tracking and CBT thought records, in one private app</title>
-    <meta name="description" content="Halname (حال‌نامه) is a private journal with two modes: two-tap mood tracking that turns your year into color, and CBT thought records that help you catch a thought, name the thinking trap, and find a balanced one — with optional suggestions from Claude.">
-    <meta name="keywords" content="Halname, حال‌نامه, mood journal, mood tracker, CBT app, thought record, cognitive distortions, cognitive behavioral therapy journal, thought diary, reframing, private journal app, AI CBT">
+    <title>Halname — a private mood journal with CBT thought records</title>
+    <meta name="description" content="Halname (حال‌نامه) is a private journal you can keep in ten seconds a day. Log good and hard moments with one tap, work through hard thoughts with CBT thought records, breathe for a minute, keep a streak that forgives, and watch your year grow into a tree.">
+    <meta name="keywords" content="Halname, حال‌نامه, mood journal, mood tracker, CBT app, thought record, cognitive distortions, breathing exercise, habit streak, private journal app, AI CBT">
     <meta name="author" content="dbaydev LLC">
     <link rel="canonical" href="https://dbay.dev/halname/">
     <link rel="alternate" hreflang="en" href="https://dbay.dev/halname/">
@@ -23,16 +23,24 @@
 
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://dbay.dev/halname/">
-    <meta property="og:title" content="Halname — track your moods, untangle your thoughts">
-    <meta property="og:description" content="Two-tap mood tracking that turns your year into color, and CBT thought records that help you reframe the thoughts behind hard days.">
+    <meta property="og:title" content="Halname — good days, hard days, and the thoughts in between">
+    <meta property="og:description" content="One-tap mood journaling, CBT thought records, a breathing minute, streaks that forgive, and a year that grows into a tree. Private by design.">
     <meta property="og:image" content="https://dbay.dev/halname/static/app-icon.png">
     <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:title" content="Halname — track your moods, untangle your thoughts">
-    <meta property="twitter:description" content="Mood tracking and CBT thought records in one private journal.">
+    <meta property="twitter:title" content="Halname — good days, hard days, and the thoughts in between">
+    <meta property="twitter:description" content="A private mood journal with CBT thought records.">
     <meta property="twitter:image" content="https://dbay.dev/halname/static/app-icon.png">
 
     <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Halname","operatingSystem":"iOS, Android","applicationCategory":"HealthApplication","description":"A private journal with two modes: two-tap mood tracking that turns your year into color, and CBT thought records with optional AI suggestions.","url":"https://dbay.dev/halname/","offers":[{"@type":"Offer","name":"Halname","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"Halname AI (monthly)","price":"4.99","priceCurrency":"USD"},{"@type":"Offer","name":"Halname AI (yearly)","price":"39.99","priceCurrency":"USD"}]}
+    {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Halname","operatingSystem":"iOS, Android","applicationCategory":"HealthApplication","description":"A private journal: one-tap mood tracking, CBT thought records, a one-minute breathing exercise, forgiving streaks and a year-in-review tree, with optional Halname AI suggestions.","url":"https://dbay.dev/halname/","offers":[{"@type":"Offer","name":"Halname","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"Halname AI (monthly)","price":"4.99","priceCurrency":"USD"},{"@type":"Offer","name":"Halname AI (yearly)","price":"39.99","priceCurrency":"USD"}]}
+    </script>
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+      {"@type":"Question","name":"Is Halname free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Mood tracking, thought records, the breathing minute, streaks, reviews, reminders and encrypted sync are free, with no ads. Only Halname AI suggestions are a subscription."}},
+      {"@type":"Question","name":"Is Halname therapy?","acceptedAnswer":{"@type":"Answer","text":"No. Halname is a self-help journal. It isn't therapy, a diagnosis or a medical device, and it works best alongside a professional."}},
+      {"@type":"Question","name":"Do I need an account?","acceptedAnswer":{"@type":"Answer","text":"No. Everything works on your phone without an account. Sign in only if you want an end-to-end encrypted backup and sync."}},
+      {"@type":"Question","name":"Who can read my journal?","acceptedAnswer":{"@type":"Answer","text":"Only you. Entries stay on your device, and synced notes, photos and thought records are end-to-end encrypted before they leave it."}}
+    ]}
     </script>
 
     <link rel="icon" type="image/png" href="/favicon.png">
@@ -43,8 +51,9 @@
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="page.css">
 </head>
-<body>
+<body class="hx">
     <div class="hn-bg"></div>
 
     <nav class="hn-nav" id="hn-nav">
@@ -54,11 +63,11 @@
         </a>
         <div class="hn-nav-end">
             <ul class="hn-nav-links">
-                <li><a href="#modes">Two modes</a></li>
-                <li><a href="#cbt">Thought records</a></li>
-                <li><a href="#what-is-cbt">What is CBT?</a></li>
+                <li><a href="#log">How it works</a></li>
+                <li><a href="#untangle">Thought records</a></li>
+                <li><a href="#ai">Halname AI</a></li>
                 <li><a href="#privacy">Privacy</a></li>
-                <li><a href="../">Home</a></li>
+                <li><a href="#faq">FAQ</a></li>
             </ul>
             <a href="fa/" class="hn-lang" hreflang="fa" lang="fa" data-lang="fa" aria-label="این صفحه به فارسی">فارسی</a>
             <button class="hn-nav-toggle" aria-label="Toggle menu">
@@ -68,287 +77,275 @@
     </nav>
 
     <main>
-        <section class="hn-section hn-hero">
-            <div style="max-width: 960px; margin: 0 auto; width: 100%;">
-                <div class="hn-hero-inner">
-                    <div>
-                        <div class="hn-hero-badge">
-                            <img src="static/app-icon.png" alt="">
-                            <span>By dbaydev LLC</span>
-                        </div>
-                        <h1 class="hn-hero-title">
-                            Track your moods. <span>Untangle your thoughts.</span>
-                        </h1>
-                        <p class="hn-hero-fa">حال‌نامه — دفترِ حالِ روزهای تو</p>
-                        <p class="hn-hero-desc">
-                            Halname is a private journal with two modes. <strong>Mood tracking</strong>: tap green for a good moment, coral for a hard one, and watch your year take color. <strong>Thought tracking</strong>: when a thought weighs on you, work through a CBT thought record — catch it, name the thinking trap, weigh the evidence, and find a kinder, truer way to see it.
-                        </p>
-                        <div class="hn-hero-actions">
-                            <a href="https://apps.apple.com/us/app/halname/id6787802388" target="_blank" rel="noopener" class="hn-btn hn-btn-primary">
-                                <i class="fab fa-apple"></i>
-                                App Store
-                            </a>
-                            <a href="https://play.google.com/store/apps/details?id=dev.dbay.halname" target="_blank" rel="noopener" class="hn-btn hn-btn-primary">
-                                <i class="fab fa-google-play"></i>
-                                Google Play
-                            </a>
-                            <a href="#modes" class="hn-btn hn-btn-secondary">
-                                See how it works
-                            </a>
-                        </div>
-                    </div>
-                    <div class="hn-hero-visual hn-hero-phones">
-                        <div class="hn-hero-glow"></div>
-                        <img src="static/screens/mood-home.webp" alt="Halname mood tracking: the screen split into a green 'Something good' half and a coral 'Something hard' half" class="hn-phone hn-phone-back" width="600" height="1304">
-                        <img src="static/screens/cbt-label.webp" alt="Halname thought record: Claude has spotted mind reading and fortune telling in the thought 'She must hate my work.'" class="hn-phone hn-phone-front" width="600" height="1304">
-                    </div>
+        <!-- Hero -->
+        <section class="hx-hero">
+            <div class="hx-hero-copy">
+                <div class="hn-hero-badge">
+                    <img src="static/app-icon.png" alt="">
+                    <span>Halname · <span class="hn-fa">حال‌نامه</span></span>
                 </div>
+                <h1 class="hx-hero-title">Good days, hard days, <em>and the thoughts in between.</em></h1>
+                <p class="hx-hero-desc">
+                    A private journal you can keep in ten seconds a day. Tap green or coral to log a moment. When something hard needs more than a line, work through it with a CBT thought record, or just breathe for a minute.
+                </p>
+                <div class="hn-hero-actions">
+                    <a href="https://apps.apple.com/us/app/halname/id6787802388" target="_blank" rel="noopener" class="hn-btn hn-btn-primary">
+                        <i class="fab fa-apple"></i> App Store
+                    </a>
+                    <a href="https://play.google.com/store/apps/details?id=dev.dbay.halname" target="_blank" rel="noopener" class="hn-btn hn-btn-primary">
+                        <i class="fab fa-google-play"></i> Google Play
+                    </a>
+                </div>
+                <ul class="hx-trust">
+                    <li><i class="fas fa-check"></i> Free, no ads</li>
+                    <li><i class="fas fa-check"></i> No account needed</li>
+                    <li><i class="fas fa-check"></i> End-to-end encrypted sync</li>
+                </ul>
+            </div>
+            <div class="hx-hero-phones" aria-hidden="false">
+                <div class="hx-hero-glow"></div>
+                <img src="static/screens/review-tree.webp" alt="Review as a tree: each day a branch, moments as leaves, flowers for balanced thoughts" class="hn-phone hx-p-left" width="600" height="1304">
+                <img src="static/screens/cbt-label.webp" alt="Thought record: Halname AI spotted mind reading and fortune telling in 'She must hate my work.'" class="hn-phone hx-p-right" width="600" height="1304">
+                <img src="static/screens/mood-home.webp" alt="Capture: the screen split into a green 'Something good' half and a coral 'Something hard' half" class="hn-phone hx-p-center" width="600" height="1304">
             </div>
         </section>
 
-        <section class="hn-section hn-intro" id="what">
-            <p class="hn-section-tag">What is Halname</p>
-            <h2 class="hn-section-title">A ledger for how your days felt — and a tool for the thoughts behind them</h2>
-            <p>
-                <strong>Halname</strong> (<span class="hn-fa">حال‌نامه</span>, "a chronicle of one's state") started as a simple nightly habit: write down one good thing and one hard thing, and look back at the whole picture at the end of the year. Our memory has a negativity bias — bad days shout, good moments whisper. A ledger keeps both honestly.
-            </p>
-            <p>
-                Some hard moments come with a thought that won't let go: <em>"They must think I'm useless." "I always mess this up."</em> For those, Halname has a second mode built on cognitive behavioral therapy, the same thought-record worksheet many CBT therapists use between sessions — redesigned to be calm, quick, and genuinely pleasant to fill in.
+        <!-- Why -->
+        <section class="hn-section hx-why">
+            <p class="hx-why-text">
+                Our memory has a negativity bias: bad days shout, good moments whisper. <strong>Halname</strong> (<span class="hn-fa">حال‌نامه</span>, "a chronicle of one's state") keeps both honestly, and gives the hard ones somewhere to go.
             </p>
         </section>
 
-        <section class="hn-section hn-modes" id="modes">
-            <p class="hn-section-tag">Two modes, one tap</p>
-            <h2 class="hn-section-title">Switch between them anytime</h2>
-            <p class="hn-section-subtitle">
-                A single Mood | CBT switch sits at the top of the app. Each mode has its own home, its own history, and its own colors — your data in both stays put.
-            </p>
-            <div class="hn-modes-grid">
-                <article class="hn-mode hn-mode-mood">
-                    <img src="static/screens/calendar.webp" alt="Halname calendar: each day colored from coral to emerald by the moments logged" class="hn-phone" width="600" height="1304" loading="lazy">
-                    <div>
-                        <p class="hn-mode-tag"><i class="fas fa-sun"></i> Mood tracking</p>
-                        <h3 class="hn-mode-title">Two taps a day. A year in color.</h3>
-                        <ul class="hn-mode-points">
-                            <li>Tap a half — good or hard — and write one line. Under ten seconds.</li>
-                            <li>Every day blends from coral to emerald. Patterns appear at a glance.</li>
-                            <li>Weekly, monthly and yearly reviews, plus a story-style replay of your year.</li>
-                        </ul>
-                    </div>
-                </article>
-                <article class="hn-mode hn-mode-cbt">
-                    <img src="static/screens/cbt-home.webp" alt="Halname CBT mode home: 'What's on your mind?' with a Catch a thought card and the five steps of a thought record" class="hn-phone" width="600" height="1304" loading="lazy">
-                    <div>
-                        <p class="hn-mode-tag"><i class="fas fa-brain"></i> Thought tracking <span class="hn-new">New in 1.6 · iPhone</span></p>
-                        <h3 class="hn-mode-title">Catch the thought. Find a truer one.</h3>
-                        <ul class="hn-mode-points">
-                            <li>A guided CBT thought record, one calm question at a time.</li>
-                            <li>Twelve thinking traps, each explained with an example.</li>
-                            <li>A journal of every reframe, and patterns in the traps you fall into most.</li>
-                        </ul>
-                    </div>
-                </article>
+        <!-- Chapter 1: Log -->
+        <section class="hx-chapter hx-c-emerald" id="log">
+            <div class="hx-chapter-copy hn-reveal">
+                <p class="hx-chapter-num">01 · Log</p>
+                <h2 class="hx-chapter-title">One tap. One line. Done.</h2>
+                <p class="hx-chapter-lead">The screen is split in two: emerald for something good, coral for something hard. Tap or swipe, write a sentence if you like, and get on with your day.</p>
+                <ul class="hx-points">
+                    <li><strong>Add a photo</strong> to any moment. It's end-to-end encrypted, so only you can see it.</li>
+                    <li><strong>A Home Screen widget</strong> logs a mood without opening the app, and shows your streak.</li>
+                    <li><strong>Reminders</strong> at the times you choose. Quiet, never guilt.</li>
+                </ul>
+            </div>
+            <div class="hx-chapter-phones hn-reveal">
+                <img src="static/screens/mood-home.webp" alt="Capture screen split into good and hard halves, with a 50-day streak badge" class="hn-phone" width="600" height="1304" loading="lazy">
             </div>
         </section>
 
-        <section class="hn-section hn-steps" id="how">
-            <p class="hn-section-tag">Mood tracking</p>
-            <h2 class="hn-section-title">Ten seconds, start to saved</h2>
-            <div class="hn-steps-grid">
-                <div class="hn-step">
-                    <div class="hn-step-num">1</div>
-                    <h3 class="hn-step-title">Tap a half</h3>
-                    <p class="hn-step-desc">The screen is split in two: emerald for something good, coral for something hard. Tap the one that matches the moment.</p>
-                </div>
-                <div class="hn-step">
-                    <div class="hn-step-num">2</div>
-                    <h3 class="hn-step-title">Write one line</h3>
-                    <p class="hn-step-desc">One sentence is enough — "coffee with an old friend", "rough meeting". Save and get on with your day.</p>
-                </div>
-                <div class="hn-step">
-                    <div class="hn-step-num">3</div>
-                    <h3 class="hn-step-title">Watch it take color</h3>
-                    <p class="hn-step-desc">Each day blends between coral and emerald based on what you logged. Weeks, months, and the year form a picture.</p>
-                </div>
+        <!-- Chapter 2: When it's hard -->
+        <section class="hx-chapter hx-c-coral hx-flip" id="hard">
+            <div class="hx-chapter-copy hn-reveal">
+                <p class="hx-chapter-num">02 · When it's hard <span class="hx-new">New</span></p>
+                <h2 class="hx-chapter-title">A hard moment gets a soft landing.</h2>
+                <p class="hx-chapter-lead">After you log something hard, Halname offers two quiet ways forward. Ignore them and you're back in a second.</p>
+                <ul class="hx-points">
+                    <li><strong>Work through this</strong> opens a thought record with your note already filled in as what happened.</li>
+                    <li><strong>Breathe for a minute</strong>: four seconds in, six out. Soft taps quicken as you breathe in and slow as you breathe out, so you can follow along with your eyes closed.</li>
+                </ul>
             </div>
-            <div class="hn-gallery" role="list" aria-label="Mood tracking screenshots">
-                <figure role="listitem"><img src="static/screens/mood-home.webp" alt="Mood home: split screen for good and hard moments" class="hn-phone" width="600" height="1304" loading="lazy"><figcaption>Capture</figcaption></figure>
-                <figure role="listitem"><img src="static/screens/calendar.webp" alt="Calendar colored by daily mood" class="hn-phone" width="600" height="1304" loading="lazy"><figcaption>Calendar</figcaption></figure>
-                <figure role="listitem"><img src="static/screens/review.webp" alt="Monthly review with a positivity score and highlights" class="hn-phone" width="600" height="1304" loading="lazy"><figcaption>Review</figcaption></figure>
+            <div class="hx-chapter-phones hx-pair hn-reveal">
+                <img src="static/screens/saved-hard.webp" alt="After saving a hard moment: Work through this, or Breathe for a minute" class="hn-phone" width="600" height="1304" loading="lazy">
+                <img src="static/screens/breathing.webp" alt="One-minute breathing: a coral circle that grows as you breathe in" class="hn-phone" width="600" height="1304" loading="lazy">
             </div>
         </section>
 
-        <section class="hn-section hn-cbt" id="cbt">
-            <p class="hn-section-tag">Thought tracking</p>
-            <h2 class="hn-section-title">A thought record, the way a CBT therapist would walk you through it</h2>
-            <p class="hn-section-subtitle">
-                Five short steps. Save after any of them and come back to finish later — often the reframe comes easier an hour after the thought.
-            </p>
-            <ol class="hn-cbt-steps">
-                <li><span class="hn-cbt-num">1</span><div><h3>Thought</h3><p>Write it exactly as it sounds in your head, plus what was happening.</p></div></li>
-                <li><span class="hn-cbt-num">2</span><div><h3>Feeling</h3><p>Pick the emotions that fit and rate how intense they are, 0–10.</p></div></li>
-                <li><span class="hn-cbt-num">3</span><div><h3>Label</h3><p>Name the thinking trap — mind reading, catastrophizing, all-or-nothing and nine more, each with an explanation.</p></div></li>
-                <li><span class="hn-cbt-num">4</span><div><h3>Evidence</h3><p>Weigh the evidence for the thought and against it, like a fair judge rather than a prosecutor.</p></div></li>
-                <li><span class="hn-cbt-num">5</span><div><h3>Reframe</h3><p>Write a balanced thought, then re-rate the feeling and see how much lighter it got.</p></div></li>
+        <!-- Chapter 3: Keep going -->
+        <section class="hx-chapter hx-c-amber" id="streak">
+            <div class="hx-chapter-copy hn-reveal">
+                <p class="hx-chapter-num">03 · Keep going <span class="hx-new">New</span></p>
+                <h2 class="hx-chapter-title">A streak that forgives.</h2>
+                <p class="hx-chapter-lead">Habits break on one bad week. Halname's streak is built to survive it, with nothing to manage.</p>
+                <ul class="hx-points">
+                    <li><strong>One missed day</strong> is always forgiven.</li>
+                    <li><strong>Every 7 days earns a freeze</strong> that covers another, up to two, used automatically.</li>
+                    <li><strong>Reminders only when your streak is at risk</strong>, at the time you usually log. Long-press one to log good or hard right there.</li>
+                    <li><strong>Milestones</strong> at 7, 30, 100 and 365 days.</li>
+                </ul>
+            </div>
+            <div class="hx-chapter-phones hx-pair hn-reveal">
+                <img src="static/screens/streak-sheet.webp" alt="Streak sheet: 50 days, this week's dots and two freezes saved" class="hn-phone" width="600" height="1304" loading="lazy">
+                <img src="static/screens/saved-milestone.webp" alt="A 30-day milestone after saving a moment" class="hn-phone" width="600" height="1304" loading="lazy">
+            </div>
+        </section>
+
+        <!-- Chapter 4: Look back -->
+        <section class="hx-chapter hx-c-emerald hx-flip" id="look-back">
+            <div class="hx-chapter-copy hn-reveal">
+                <p class="hx-chapter-num">04 · Look back <span class="hx-new">New</span></p>
+                <h2 class="hx-chapter-title">Your year grows into a tree.</h2>
+                <p class="hx-chapter-lead">Scroll down the trunk from today into the past. Every day you logged is a branch, every moment a leaf in its color, and a flower marks each thought you reframed.</p>
+                <ul class="hx-points">
+                    <li><strong>A calendar in color</strong>: each day blends from coral to emerald.</li>
+                    <li><strong>Week, month and year recaps</strong> with a positivity score, highlights, and a story-style replay of your year.</li>
+                    <li><strong>A past reframe</strong> resurfaces now and then, in your own words.</li>
+                </ul>
+            </div>
+            <div class="hx-chapter-phones hx-trio hn-reveal">
+                <img src="static/screens/calendar.webp" alt="Calendar where each day is colored by its moments" class="hn-phone" width="600" height="1304" loading="lazy">
+                <img src="static/screens/review-tree.webp" alt="The Review tree, December 2026" class="hn-phone" width="600" height="1304" loading="lazy">
+                <img src="static/screens/review-recap.webp" alt="Monthly recap with a positivity score of 71" class="hn-phone" width="600" height="1304" loading="lazy">
+            </div>
+        </section>
+
+        <!-- Chapter 5: Untangle -->
+        <section class="hx-chapter hx-c-iris hx-wide" id="untangle">
+            <div class="hx-chapter-copy hx-centered hn-reveal">
+                <p class="hx-chapter-num">05 · Untangle · iPhone</p>
+                <h2 class="hx-chapter-title">Catch the thought. Find a truer one.</h2>
+                <p class="hx-chapter-lead">Some hard moments come with a thought that won't let go: <em>"They must think I'm useless."</em> Halname's second mode is the CBT thought record many therapists use between sessions, one calm question at a time. Save after any step and finish later.</p>
+            </div>
+            <ol class="hx-steps hn-reveal">
+                <li><span>1</span><h3>Thought</h3><p>Write it exactly as it sounds in your head.</p></li>
+                <li><span>2</span><h3>Feeling</h3><p>Name the emotions and rate them 0–10.</p></li>
+                <li><span>3</span><h3>Label</h3><p>Spot the thinking trap, from twelve with examples.</p></li>
+                <li><span>4</span><h3>Evidence</h3><p>Weigh it like a fair judge, not a prosecutor.</p></li>
+                <li><span>5</span><h3>Reframe</h3><p>Write a balanced thought and re-rate the feeling.</p></li>
             </ol>
-            <div class="hn-gallery" role="list" aria-label="Thought record screenshots">
-                <figure role="listitem"><img src="static/screens/cbt-label.webp" alt="Label step: Claude spotted mind reading and fortune telling, with a reason for each" class="hn-phone" width="600" height="1304" loading="lazy"><figcaption>Name the trap</figcaption></figure>
-                <figure role="listitem"><img src="static/screens/cbt-evidence.webp" alt="Evidence step: evidence for and against, with Claude's suggestions to add" class="hn-phone" width="600" height="1304" loading="lazy"><figcaption>Weigh the evidence</figcaption></figure>
-                <figure role="listitem"><img src="static/screens/cbt-reframe.webp" alt="Reframe step: two balanced thoughts suggested by Claude" class="hn-phone" width="600" height="1304" loading="lazy"><figcaption>Find a balanced thought</figcaption></figure>
-                <figure role="listitem"><img src="static/screens/cbt-journal.webp" alt="Journal of thought records with reframes, thinking traps and intensity before and after" class="hn-phone" width="600" height="1304" loading="lazy"><figcaption>Journal</figcaption></figure>
-                <figure role="listitem"><img src="static/screens/cbt-patterns.webp" alt="Patterns: thoughts caught, reframed, average intensity drop and most common thinking traps" class="hn-phone" width="600" height="1304" loading="lazy"><figcaption>Patterns</figcaption></figure>
+            <div class="hx-rail hn-reveal" role="list" aria-label="Thought record screenshots">
+                <figure role="listitem"><img src="static/screens/cbt-home.webp" alt="CBT home: What's on your mind? with a Catch a thought card" class="hn-phone" width="600" height="1304" loading="lazy"><figcaption>Catch a thought</figcaption></figure>
+                <figure role="listitem"><img src="static/screens/cbt-label.webp" alt="Label step with Halname AI's spotted traps" class="hn-phone" width="600" height="1304" loading="lazy"><figcaption>Name the trap</figcaption></figure>
+                <figure role="listitem"><img src="static/screens/cbt-evidence.webp" alt="Evidence step with suggestions" class="hn-phone" width="600" height="1304" loading="lazy"><figcaption>Weigh the evidence</figcaption></figure>
+                <figure role="listitem"><img src="static/screens/cbt-reframe.webp" alt="Reframe step with balanced thoughts" class="hn-phone" width="600" height="1304" loading="lazy"><figcaption>Find a balanced thought</figcaption></figure>
+                <figure role="listitem"><img src="static/screens/cbt-journal.webp" alt="Journal of thought records with intensity before and after" class="hn-phone" width="600" height="1304" loading="lazy"><figcaption>Journal</figcaption></figure>
+                <figure role="listitem"><img src="static/screens/cbt-patterns.webp" alt="Patterns: thoughts caught, reframed, and the most common traps" class="hn-phone" width="600" height="1304" loading="lazy"><figcaption>Patterns</figcaption></figure>
             </div>
+        </section>
 
-            <div class="hn-ai">
-                <div>
-                    <p class="hn-section-tag hn-tag-iris"><i class="fas fa-wand-magic-sparkles"></i> Halname AI — optional</p>
-                    <h3 class="hn-ai-title">A kinder second opinion, whenever a thought gets loud</h3>
-                    <p>
-                        Turn on Halname AI and <strong>Claude</strong>, by Anthropic, joins each step: it labels the thinking traps in your thought and says which words give them away, suggests evidence that doesn't fit, and offers balanced thoughts that are believable rather than forced-positive. Everything is a suggestion you can edit or ignore — and it answers in whatever language you write in.
-                    </p>
-                    <ul class="hn-mode-points">
-                        <li>Only the thought record you're working on is sent. Nothing is stored by Halname.</li>
-                        <li>If a thought sounds like a crisis, Halname shows helplines instead of suggestions.</li>
-                        <li>Thought records themselves, and mood tracking, are always free.</li>
+        <!-- Halname AI -->
+        <section class="hn-section hx-ai" id="ai">
+            <div class="hx-ai-head">
+                <p class="hn-section-tag hn-tag-iris"><i class="fas fa-wand-magic-sparkles"></i> Halname AI · optional</p>
+                <h2 class="hn-section-title">A kinder second opinion, when a thought gets loud.</h2>
+                <p class="hn-section-subtitle">Halname AI joins each step of a thought record: it names the thinking traps and the words that give them away, suggests evidence that doesn't fit, and offers balanced thoughts that are believable rather than forced-positive. Everything is a suggestion you can edit or ignore, in whatever language you write in.</p>
+            </div>
+            <div class="hx-compare">
+                <div class="hx-plan">
+                    <h3>Halname</h3>
+                    <p class="hx-plan-price">Free</p>
+                    <p class="hx-plan-note">For good. No ads.</p>
+                    <ul>
+                        <li>One-tap mood journal, photos and widgets</li>
+                        <li>CBT thought records, journal and patterns</li>
+                        <li>Breathing minute and forgiving streaks</li>
+                        <li>Tree, calendar and recaps</li>
+                        <li>End-to-end encrypted sync</li>
                     </ul>
-                    <p class="hn-ai-why">
-                        <strong>Why it's paid.</strong> Everything else in Halname runs on your phone and costs us nothing to keep running — so it's free, for good. AI is different: every suggestion is a paid request to Anthropic's servers. The subscription covers that cost, and keeps Halname free of ads and free of selling data.
-                    </p>
                 </div>
-                <div class="hn-ai-price">
-                    <p class="hn-ai-trial">1 week free</p>
-                    <p class="hn-ai-amount">$4.99<span> / month</span></p>
-                    <p class="hn-ai-or">or <strong>$39.99 / year</strong> — save 33%</p>
-                    <p class="hn-ai-note">iPhone. Cancel before the trial ends and you won't be charged.</p>
+                <div class="hx-plan hx-plan-ai">
+                    <h3><i class="fas fa-wand-magic-sparkles"></i> Halname AI</h3>
+                    <p class="hx-plan-price"><span class="hn-ltr">$4.99</span><small> / month</small></p>
+                    <p class="hx-plan-note">or <strong><span class="hn-ltr">$39.99</span> / year</strong>, save 33%. First week free.</p>
+                    <ul>
+                        <li>Everything in Halname</li>
+                        <li>Thinking traps spotted, with reasons</li>
+                        <li>Evidence and balanced-thought suggestions</li>
+                        <li>Helplines instead of suggestions if a thought sounds like a crisis</li>
+                    </ul>
+                    <p class="hx-plan-fine">iPhone. Cancel before the trial ends and you won't be charged.</p>
                 </div>
             </div>
-
-            <div class="hn-afford">
+            <p class="hx-ai-why">
+                <strong>Why it's paid.</strong> Everything else in Halname runs on your phone and costs us nothing to keep running, so it's free. Every AI suggestion is a paid request to our AI provider; the subscription covers that, and keeps Halname free of ads and data selling. Only the thought record you're working on is sent, and nothing is stored.
+            </p>
+            <div class="hn-afford" id="afford">
                 <div class="hn-afford-icon"><i class="fas fa-hand-holding-heart" aria-hidden="true"></i></div>
                 <div>
                     <h3 class="hn-afford-title">Can't afford it? Your mental health comes first.</h3>
                     <p>
-                        If the price stands between you and the help you need, email <a href="mailto:halname@dbay.dev?subject=Halname%20AI%20free%20year">halname@dbay.dev</a> and write us one line about why Halname AI would help you. We'll send you a code for <strong>a free year</strong> — no proof, no questions. (Like any App Store subscription, it renews after the year unless you cancel; you can cancel right after redeeming and still keep the whole free year.)
+                        Email <a href="mailto:halname@dbay.dev?subject=Halname%20AI%20free%20year">halname@dbay.dev</a> with one line about why Halname AI would help you, and we'll send a code for <strong>a free year</strong>. No proof, no questions. (Like any App Store subscription it renews after the year unless you cancel; you can cancel right after redeeming and keep the whole year.)
                     </p>
                 </div>
             </div>
         </section>
 
+        <!-- Privacy -->
+        <section class="hn-section hx-privacy" id="privacy">
+            <p class="hn-section-tag">Privacy</p>
+            <h2 class="hn-section-title">Your feelings are nobody's business.</h2>
+            <div class="hx-privacy-grid">
+                <div><i class="fas fa-mobile-screen"></i><h3>On your phone</h3><p>No account needed. Entries stay on your device, protected by its own encryption.</p></div>
+                <div><i class="fas fa-lock"></i><h3>Encrypted sync</h3><p>Turn on sync and notes, photos and thought records are end-to-end encrypted before upload. The key stays in your iCloud Keychain; we can't read them.</p></div>
+                <div><i class="fas fa-wand-magic-sparkles"></i><h3>AI only if you choose</h3><p>Off unless you subscribe. Only the thought record you're on is sent, never your journal, and it isn't stored.</p></div>
+                <div><i class="fas fa-ban"></i><h3>No ads, ever</h3><p>Your data is never sold. Analytics count taps, never words.</p></div>
+            </div>
+            <p class="hx-privacy-link">Full details in our <a href="privacy/">Privacy Policy</a>.</p>
+        </section>
+
+        <!-- What is CBT -->
         <section class="hn-section hn-tldr" id="what-is-cbt">
             <p class="hn-section-tag hn-tag-iris">What is CBT? The TL;DR</p>
-            <h2 class="hn-section-title">Thoughts, feelings and actions are connected — and thoughts can be tested</h2>
+            <h2 class="hn-section-title">Thoughts, feelings and actions are connected, and thoughts can be tested.</h2>
             <ul class="hn-tldr-points">
                 <li><strong>What it is.</strong> Cognitive behavioral therapy (CBT) is a structured, present-focused talking therapy that helps you change unhelpful ways of thinking and acting.<sup><a href="#ref-nhs">[1]</a></sup></li>
                 <li><strong>The core idea.</strong> How you <em>interpret</em> a situation shapes how you feel about it more than the situation itself. Spot the interpretation, test it against the facts, and the feeling often softens.<sup><a href="#ref-beck">[2]</a></sup></li>
-                <li><strong>Where it came from.</strong> Psychiatrist Aaron T. Beck developed cognitive therapy in the 1960s–70s, first for depression.<sup><a href="#ref-beck-book">[3]</a></sup> David Burns later popularized the list of "cognitive distortions" — the thinking traps Halname helps you name.<sup><a href="#ref-burns">[4]</a></sup></li>
+                <li><strong>Where it came from.</strong> Psychiatrist Aaron T. Beck developed cognitive therapy in the 1960s–70s, first for depression.<sup><a href="#ref-beck-book">[3]</a></sup> David Burns later popularized the list of "cognitive distortions", the thinking traps Halname helps you name.<sup><a href="#ref-burns">[4]</a></sup></li>
                 <li><strong>The thought record.</strong> Writing down the situation, the automatic thought, the emotion, the distortion, the evidence for and against, and a balanced thought is one of CBT's core homework tools.<sup><a href="#ref-padesky">[5]</a></sup><sup><a href="#ref-mindtrace">[6]</a></sup></li>
                 <li><strong>Does it work?</strong> CBT is one of the most studied psychotherapies. A review of 106 meta-analyses (from 269 identified) found strong evidence for it, with the strongest support for anxiety disorders, somatoform disorders, bulimia, anger control problems and general stress.<sup><a href="#ref-hofmann">[7]</a></sup> It's a recommended treatment for depression, anxiety, PTSD and more.<sup><a href="#ref-nhs">[1]</a></sup><sup><a href="#ref-apa">[8]</a></sup></li>
-                <li><strong>How it's usually done.</strong> A set number of sessions with a trained therapist — usually 5 to 15 on the NHS,<sup><a href="#ref-nhs">[1]</a></sup> or 12 to 16 as the APA describes it<sup><a href="#ref-apa">[8]</a></sup> — with practice in between. That practice is where a thought record helps most.</li>
+                <li><strong>How it's usually done.</strong> A set number of sessions with a trained therapist (usually 5 to 15 on the NHS,<sup><a href="#ref-nhs">[1]</a></sup> or 12 to 16 as the APA describes it<sup><a href="#ref-apa">[8]</a></sup>) with practice in between. That practice is where a thought record helps most.</li>
             </ul>
             <p class="hn-tldr-note">
                 <i class="fas fa-heart" aria-hidden="true"></i>
                 <span>Halname is a self-help journal. It isn't therapy, a diagnosis, or a medical device, and it doesn't replace a professional. It works best alongside a CBT therapist. If you're in crisis or thinking about harming yourself, contact your local emergency number or <a href="https://findahelpline.com" target="_blank" rel="noopener">find a helpline near you</a>.</span>
             </p>
-            <h3 class="hn-refs-title">References</h3>
-            <ol class="hn-refs">
-                <li id="ref-nhs">NHS. <a href="https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/talking-therapies-and-counselling/cognitive-behavioural-therapy-cbt/overview/" target="_blank" rel="noopener">Cognitive behavioural therapy (CBT)</a>.</li>
-                <li id="ref-beck">Beck Institute for Cognitive Behavior Therapy. <a href="https://beckinstitute.org/about/understanding-cbt/" target="_blank" rel="noopener">Understanding CBT</a>.</li>
-                <li id="ref-beck-book">Beck, A. T., Rush, A. J., Shaw, B. F., &amp; Emery, G. (1979). <em>Cognitive Therapy of Depression</em>. Guilford Press.</li>
-                <li id="ref-burns">Burns, D. D. (1980). <em>Feeling Good: The New Mood Therapy</em>. William Morrow.</li>
-                <li id="ref-padesky">Greenberger, D., &amp; Padesky, C. A. (2015). <em>Mind Over Mood: Change How You Feel by Changing the Way You Think</em> (2nd ed.). Guilford Press.</li>
-                <li id="ref-mindtrace">MindTrace. <a href="https://www.mindtrace.co/post/beginner-s-guide-to-cbt-thought-records-why-tracking-your-thoughts-matters" target="_blank" rel="noopener">Beginner's guide to CBT thought records</a>.</li>
-                <li id="ref-hofmann">Hofmann, S. G., Asnaani, A., Vonk, I. J. J., Sawyer, A. T., &amp; Fang, A. (2012). <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3584580/" target="_blank" rel="noopener">The efficacy of cognitive behavioral therapy: A review of meta-analyses</a>. <em>Cognitive Therapy and Research, 36</em>(5), 427–440. doi:10.1007/s10608-012-9476-1</li>
-                <li id="ref-apa">American Psychological Association. <a href="https://www.apa.org/ptsd-guideline/treatments/cognitive-behavioral-therapy" target="_blank" rel="noopener">Cognitive behavioral therapy (CBT)</a>. Clinical Practice Guideline for the Treatment of PTSD.</li>
-            </ol>
+            <details class="hx-refs">
+                <summary>References</summary>
+                <ol class="hn-refs">
+                    <li id="ref-nhs">NHS. <a href="https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/talking-therapies-and-counselling/cognitive-behavioural-therapy-cbt/overview/" target="_blank" rel="noopener">Cognitive behavioural therapy (CBT)</a>.</li>
+                    <li id="ref-beck">Beck Institute for Cognitive Behavior Therapy. <a href="https://beckinstitute.org/about/understanding-cbt/" target="_blank" rel="noopener">Understanding CBT</a>.</li>
+                    <li id="ref-beck-book">Beck, A. T., Rush, A. J., Shaw, B. F., &amp; Emery, G. (1979). <em>Cognitive Therapy of Depression</em>. Guilford Press.</li>
+                    <li id="ref-burns">Burns, D. D. (1980). <em>Feeling Good: The New Mood Therapy</em>. William Morrow.</li>
+                    <li id="ref-padesky">Greenberger, D., &amp; Padesky, C. A. (2015). <em>Mind Over Mood: Change How You Feel by Changing the Way You Think</em> (2nd ed.). Guilford Press.</li>
+                    <li id="ref-mindtrace">MindTrace. <a href="https://www.mindtrace.co/post/beginner-s-guide-to-cbt-thought-records-why-tracking-your-thoughts-matters" target="_blank" rel="noopener">Beginner's guide to CBT thought records</a>.</li>
+                    <li id="ref-hofmann">Hofmann, S. G., Asnaani, A., Vonk, I. J. J., Sawyer, A. T., &amp; Fang, A. (2012). <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3584580/" target="_blank" rel="noopener">The efficacy of cognitive behavioral therapy: A review of meta-analyses</a>. <em>Cognitive Therapy and Research, 36</em>(5), 427–440. doi:10.1007/s10608-012-9476-1</li>
+                    <li id="ref-apa">American Psychological Association. <a href="https://www.apa.org/ptsd-guideline/treatments/cognitive-behavioral-therapy" target="_blank" rel="noopener">Cognitive behavioral therapy (CBT)</a>. Clinical Practice Guideline for the Treatment of PTSD.</li>
+                </ol>
+            </details>
         </section>
 
-        <section class="hn-section hn-features" id="features">
-            <p class="hn-section-tag">Features</p>
-            <h2 class="hn-section-title">Small app, honest picture</h2>
-            <p class="hn-section-subtitle">
-                Capture in seconds, reframe when it matters, review across a year — and keep every word private.
-            </p>
-            <div class="hn-features-grid">
-                <div class="hn-feature-card">
-                    <div class="hn-feature-icon"><i class="fas fa-hand-pointer"></i></div>
-                    <h3 class="hn-feature-title">Two-tap capture</h3>
-                    <p class="hn-feature-desc">Good or hard, one line of text, saved. Designed to take less than ten seconds so you'll actually do it daily.</p>
-                </div>
-                <div class="hn-feature-card">
-                    <div class="hn-feature-icon"><i class="fas fa-calendar-days"></i></div>
-                    <h3 class="hn-feature-title">A calendar in color</h3>
-                    <p class="hn-feature-desc">Every day is tinted along a coral-to-emerald gradient from your entries. Patterns appear at a glance.</p>
-                </div>
-                <div class="hn-feature-card">
-                    <div class="hn-feature-icon hn-icon-iris"><i class="fas fa-brain"></i></div>
-                    <h3 class="hn-feature-title">CBT thought records</h3>
-                    <p class="hn-feature-desc">Thought, feeling, label, evidence, reframe — one calm question at a time, with intensity before and after.</p>
-                </div>
-                <div class="hn-feature-card">
-                    <div class="hn-feature-icon hn-icon-iris"><i class="fas fa-wand-magic-sparkles"></i></div>
-                    <h3 class="hn-feature-title">Suggestions from Claude</h3>
-                    <p class="hn-feature-desc">Optional Halname AI names the thinking traps and suggests evidence and balanced thoughts. Always yours to edit.</p>
-                </div>
-                <div class="hn-feature-card">
-                    <div class="hn-feature-icon"><i class="fas fa-chart-simple"></i></div>
-                    <h3 class="hn-feature-title">Reviews and patterns</h3>
-                    <p class="hn-feature-desc">Week, month and year summaries of your moods, and the thinking traps that show up most in your thoughts.</p>
-                </div>
-                <div class="hn-feature-card">
-                    <div class="hn-feature-icon"><i class="fas fa-magnifying-glass"></i></div>
-                    <h3 class="hn-feature-title">Search everything</h3>
-                    <p class="hn-feature-desc">Find that dinner, that hard week, that reframe that helped — searched on your device.</p>
-                </div>
-                <div class="hn-feature-card">
-                    <div class="hn-feature-icon"><i class="fas fa-bell"></i></div>
-                    <h3 class="hn-feature-title">Gentle reminders</h3>
-                    <p class="hn-feature-desc">Set as many daily reminder times as you like. No guilt — just a quiet nudge to write the day down.</p>
-                </div>
-                <div class="hn-feature-card">
-                    <div class="hn-feature-icon"><i class="fas fa-cloud-arrow-up"></i></div>
-                    <h3 class="hn-feature-title">Encrypted sync, if you want it</h3>
-                    <p class="hn-feature-desc">Sign in with Apple or Google to back up and sync. Notes and thought records are end-to-end encrypted before they leave your phone.</p>
-                </div>
-            </div>
+        <!-- FAQ -->
+        <section class="hn-section hx-faq" id="faq">
+            <p class="hn-section-tag">FAQ</p>
+            <h2 class="hn-section-title">Questions, answered.</h2>
+            <details>
+                <summary>Is Halname free?</summary>
+                <p>Yes. Mood tracking, thought records, the breathing minute, streaks, reviews, reminders and encrypted sync are free, with no ads. Only Halname AI suggestions are a subscription, and <a href="#afford">we'll give it free</a> to anyone who can't afford it.</p>
+            </details>
+            <details>
+                <summary>Is it therapy?</summary>
+                <p>No. Halname is a self-help journal built on a common CBT exercise. It isn't therapy, a diagnosis or a medical device, and it works best alongside a professional.</p>
+            </details>
+            <details>
+                <summary>Do I need an account?</summary>
+                <p>No. Everything works on your phone without one. Sign in with Apple or Google only if you want an encrypted backup and sync between devices.</p>
+            </details>
+            <details>
+                <summary>Who can read my journal?</summary>
+                <p>Only you. Entries stay on your device, and synced notes, photos and thought records are end-to-end encrypted before they leave it. Not even we can read them.</p>
+            </details>
+            <details>
+                <summary>What happens if I miss a day?</summary>
+                <p>Nothing bad. One missed day never breaks a streak, and every seven days you log earns a freeze that covers another. They're used automatically.</p>
+            </details>
+            <details>
+                <summary>Is it on Android?</summary>
+                <p>Yes, on Google Play. Thought records and Halname AI are iPhone-only for now, and new features arrive on iPhone first.</p>
+            </details>
         </section>
 
-        <section class="hn-section hn-privacy" id="privacy">
-            <p class="hn-section-tag">Privacy</p>
-            <h2 class="hn-section-title">Your feelings are nobody's business</h2>
-            <p>
-                Halname works without an account: your moods and thought records stay on your phone, protected by your device's own encryption. If you turn on sync, notes and entire thought records are end-to-end encrypted on the device before upload — the key stays in your iCloud Keychain, so not even we can read them.
-            </p>
-            <p>
-                Halname AI is off unless you subscribe. When it's on, only the thought record you're working on goes to Claude to generate suggestions — never the rest of your journal — and we don't store or log what you wrote.
-            </p>
-            <ul class="hn-privacy-points">
-                <li><i class="fas fa-check"></i> No account required</li>
-                <li><i class="fas fa-check"></i> On-device by default</li>
-                <li><i class="fas fa-check"></i> End-to-end encrypted sync</li>
-                <li><i class="fas fa-check"></i> AI only if you choose it</li>
-                <li><i class="fas fa-check"></i> Your words are never stored for AI</li>
-                <li><i class="fas fa-check"></i> No ads, data never sold</li>
-            </ul>
-            <p style="margin-top: 1.25rem;">
-                For full details, see our <a href="privacy/">Privacy Policy</a>.
-            </p>
-        </section>
-
+        <!-- Download -->
         <section class="hn-section hn-download" id="download">
             <div class="hn-download-box">
-                <p class="hn-section-tag">Download</p>
-                <h2 class="hn-section-title">Available on the App Store and Google Play</h2>
-                <p class="hn-section-subtitle">
-                    Halname is free on iPhone and Android. CBT thought records are new in version 1.6 for iPhone, with optional Halname AI from $4.99 a month after a free week.
-                </p>
+                <img src="static/app-icon.png" alt="" class="hx-download-icon">
+                <h2 class="hn-section-title">Start with one moment today.</h2>
+                <p class="hn-section-subtitle">Free on iPhone and Android.</p>
                 <div class="hn-download-actions">
                     <a href="https://apps.apple.com/us/app/halname/id6787802388" target="_blank" rel="noopener" class="hn-btn hn-btn-primary">
-                        <i class="fab fa-apple"></i>
-                        Download on the App Store
+                        <i class="fab fa-apple"></i> Download on the App Store
                     </a>
                     <a href="https://play.google.com/store/apps/details?id=dev.dbay.halname" target="_blank" rel="noopener" class="hn-btn hn-btn-primary">
-                        <i class="fab fa-google-play"></i>
-                        Get it on Google Play
+                        <i class="fab fa-google-play"></i> Get it on Google Play
                     </a>
                 </div>
             </div>
@@ -365,7 +362,7 @@
         </div>
         <p class="hn-footer-copy">&copy; 2026 dbaydev LLC. All rights reserved.</p>
         <p class="hn-footer-disclaimer">
-            Halname and <span class="hn-fa">حال‌نامه</span> are products of dbaydev LLC. iOS and App Store are trademarks of Apple Inc. Android and Google Play are trademarks of Google LLC. Claude is a trademark of Anthropic PBC.
+            Halname and <span class="hn-fa">حال‌نامه</span> are products of dbaydev LLC. iOS and App Store are trademarks of Apple Inc. Android and Google Play are trademarks of Google LLC.
         </p>
     </footer>
 

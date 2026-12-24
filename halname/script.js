@@ -27,7 +27,7 @@
     });
   }, observerOptions);
 
-  document.querySelectorAll('.hn-feature-card, .hn-plan').forEach(function (el) {
+  document.querySelectorAll('.hn-feature-card, .hn-plan, .hn-reveal').forEach(function (el) {
     observer.observe(el);
   });
 
